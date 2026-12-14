@@ -64,7 +64,7 @@
       "featured": false,
       "launchMode": "player",
       "url": "./games/game-1/index.html",
-      "thumbnail": "",
+      "thumbnail": "./assets/game-1-thumb.png",
       "tags": ["カードゲーム", "対CPU", "スマホ対応"],
       "icon": "🃏"
     },
@@ -80,7 +80,7 @@
       "featured": false,
       "launchMode": "player",
       "url": "./games/game-2/index.html",
-      "thumbnail": "",
+      "thumbnail": "./assets/game-2-thumb.png",
       "tags": ["パズル", "全30ステージ", "スマホ対応"],
       "icon": "🐱"
     }
