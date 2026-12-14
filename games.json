@@ -54,35 +54,35 @@
     },
     {
       "id": "game-1",
-      "title": "ミニゲーム #1",
-      "subtitle": "ただいま開店準備中",
-      "description": "既存のミニゲーム1を配置するスロットです。games/game-1/ にファイルを追加し、games.json の status を playable に変更するとここに登場します。",
-      "category": "ミニゲーム",
-      "badge": "COMING SOON",
+      "title": "1か7か",
+      "subtitle": "2人用・読み合いのカードバトル",
+      "description": "スネークドラフトで手札を作り、全6ラウンドでCPUと対戦する2人用カードゲームのWeb版。1か7か、読み合いが勝負を分けます。",
+      "category": "カードゲーム",
+      "badge": "NEW",
       "accent": "amber",
-      "status": "coming_soon",
+      "status": "playable",
       "featured": false,
       "launchMode": "player",
       "url": "./games/game-1/index.html",
       "thumbnail": "",
-      "icon": "🍋",
-      "tags": ["準備中", "スロット #1"]
+      "tags": ["カードゲーム", "対CPU", "スマホ対応"],
+      "icon": "🃏"
     },
     {
       "id": "game-2",
-      "title": "ミニゲーム #2",
-      "subtitle": "ただいま開店準備中",
-      "description": "既存のミニゲーム2を配置するスロットです。games/game-2/ にファイルを追加し、games.json の status を playable に変更するとここに登場します。",
-      "category": "ミニゲーム",
-      "badge": "COMING SOON",
+      "title": "ピンぬきレスキュー",
+      "subtitle": "全30ステージのピンぬきパズル",
+      "description": "ピンを抜く順番を考えて、水を猫のもとへ導くパズル。溶岩や敵を避けながら、全30ステージに挑戦できます。",
+      "category": "パズル",
+      "badge": "NEW",
       "accent": "mint",
-      "status": "coming_soon",
+      "status": "playable",
       "featured": false,
       "launchMode": "player",
       "url": "./games/game-2/index.html",
       "thumbnail": "",
-      "icon": "🍈",
-      "tags": ["準備中", "スロット #2"]
+      "tags": ["パズル", "全30ステージ", "スマホ対応"],
+      "icon": "🐱"
     }
   ]
 }
