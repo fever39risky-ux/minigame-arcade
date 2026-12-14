@@ -1,0 +1,88 @@
+{
+  "site": {
+    "title": "放課後ミニゲームカフェ",
+    "englishTitle": "AFTER SCHOOL ARCADE",
+    "tagline": "ブラウザですぐ遊べる、ゆるっと楽しいミニゲーム集",
+    "footerNote": "PC・スマホのブラウザからインストール不要で遊べます"
+  },
+  "games": [
+    {
+      "id": "schoolgirls",
+      "title": "放課後アバタースタジオ",
+      "subtitle": "橘・七瀬・藤堂・白峰",
+      "description": "4人のキャラクターを直接ドラッグ＆タップして遊べるLive2D風スタジオ。髪・胸・スカートの物理揺れと、触った場所ごとの表情・セリフリアクションを楽しめます。",
+      "category": "ふれあい",
+      "badge": "NEW / おすすめ",
+      "accent": "pink",
+      "status": "playable",
+      "featured": true,
+      "launchMode": "player",
+      "url": "./games/schoolgirls/index.html?group=schoolgirls",
+      "thumbnail": "./assets/schoolgirls-thumb.png",
+      "tags": ["Live2D風", "物理揺れ", "スマホ対応"],
+      "controlsHint": "ドラッグで揺らす・頭をなでる・表情ボタンで切り替え",
+      "quickLinks": [
+        {
+          "label": "橘",
+          "role": "水泳部",
+          "avatar": "./assets/char-tachibana.png",
+          "query": "model=tachibana",
+          "color": "sky"
+        },
+        {
+          "label": "七瀬",
+          "role": "ツインテ",
+          "avatar": "./assets/char-nanase.png",
+          "query": "model=nanase",
+          "color": "pink"
+        },
+        {
+          "label": "藤堂",
+          "role": "メガネ",
+          "avatar": "./assets/char-todo.png",
+          "query": "model=todo",
+          "color": "violet"
+        },
+        {
+          "label": "白峰",
+          "role": "黒髪ロング",
+          "avatar": "./assets/char-shiramine.png",
+          "query": "model=shiramine",
+          "color": "mint"
+        }
+      ]
+    },
+    {
+      "id": "game-1",
+      "title": "ミニゲーム #1",
+      "subtitle": "ただいま開店準備中",
+      "description": "既存のミニゲーム1を配置するスロットです。games/game-1/ にファイルを追加し、games.json の status を playable に変更するとここに登場します。",
+      "category": "ミニゲーム",
+      "badge": "COMING SOON",
+      "accent": "amber",
+      "status": "coming_soon",
+      "featured": false,
+      "launchMode": "player",
+      "url": "./games/game-1/index.html",
+      "thumbnail": "",
+      "icon": "🍋",
+      "tags": ["準備中", "スロット #1"]
+    },
+    {
+      "id": "game-2",
+      "title": "ミニゲーム #2",
+      "subtitle": "ただいま開店準備中",
+      "description": "既存のミニゲーム2を配置するスロットです。games/game-2/ にファイルを追加し、games.json の status を playable に変更するとここに登場します。",
+      "category": "ミニゲーム",
+      "badge": "COMING SOON",
+      "accent": "mint",
+      "status": "coming_soon",
+      "featured": false,
+      "launchMode": "player",
+      "url": "./games/game-2/index.html",
+      "thumbnail": "",
+      "icon": "🍈",
+      "tags": ["準備中", "スロット #2"]
+    }
+  ]
+}

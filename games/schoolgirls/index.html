@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#09090b" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>放課後アバタースタジオ（橘・七瀬・藤堂・白峰）</title>
+    <meta
+      name="description"
+      content="橘・七瀬・藤堂・白峰の4人を直接触って動かせるインタラクティブ2Dキャラクタースタジオ。髪・胸・スカートをドラッグして物理揺れと表情リアクションを楽しめます。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="放課後アバタースタジオ（橘・七瀬・藤堂・白峰）" />
+    <meta
+      property="og:description"
+      content="橘・七瀬・藤堂・白峰の4人を直接ドラッグして表情リアクションと物理演算を楽しめるWebデモ"
+    />
+    <meta property="og:url" content="https://fever39risky-ux.github.io/minigame-arcade/games/schoolgirls/" />
+    <meta property="og:image" content="https://fever39risky-ux.github.io/minigame-arcade/assets/schoolgirls-thumb.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="放課後アバタースタジオ（橘・七瀬・藤堂・白峰）" />
+    <meta
+      name="twitter:description"
+      content="ブラウザで直接触って動かせるインタラクティブ2Dキャラ（橘・七瀬・藤堂・白峰）。スマホ＆PC対応！"
+    />
+    <meta name="twitter:image" content="https://fever39risky-ux.github.io/minigame-arcade/assets/schoolgirls-thumb.png" />
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        if (!params.get('group') && !params.get('model')) {
+          params.set('group', 'schoolgirls');
+          window.history.replaceState(null, '', '?' + params.toString() + window.location.hash);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-Pwle5jSq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D5TjOme6.css">
+  </head>
+  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-100 overflow-hidden overscroll-none">
+    <div id="root"></div>
+  </body>
+</html>
