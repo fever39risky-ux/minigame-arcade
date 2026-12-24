@@ -10,17 +10,21 @@
       "id": "schoolgirls",
       "title": "放課後アバタースタジオ",
       "subtitle": "橘・七瀬・藤堂・白峰",
-      "description": "4人のキャラクターを直接ドラッグ＆タップして遊べるLive2D風スタジオ。教室・プール・図書室・屋上の「イラスト↔実写」背景切替、好感度で変化するセリフ＆照れ赤面、強風ボタンやフォト撮影まで楽しめます。",
+      "description": "4人のキャラクターを直接ドラッグ＆タップして遊べるLive2D風スタジオ。髪・胸・スカートの物理揺れと、触った場所ごとの表情・セリフリアクションを楽しめます。",
       "category": "ふれあい",
-      "badge": "NEW / 大型アプデ",
+      "badge": "NEW / おすすめ",
       "accent": "pink",
       "status": "playable",
       "featured": true,
       "launchMode": "player",
       "url": "./games/schoolgirls/index.html?group=schoolgirls",
       "thumbnail": "./assets/schoolgirls-thumb.png",
-      "tags": ["Live2D風", "イラスト↔実写背景", "好感度＆撮影"],
-      "controlsHint": "ドラッグでふれあい・背景切替・風ボタン・フォト撮影対応",
+      "tags": [
+        "Live2D風",
+        "物理揺れ",
+        "スマホ対応"
+      ],
+      "controlsHint": "ドラッグで揺らす・頭をなでる・表情ボタンで切り替え",
       "quickLinks": [
         {
           "label": "橘",
@@ -65,7 +69,11 @@
       "launchMode": "player",
       "url": "./games/game-1/index.html",
       "thumbnail": "./assets/game-1-thumb.png",
-      "tags": ["カードゲーム", "対CPU", "スマホ対応"],
+      "tags": [
+        "カードゲーム",
+        "対CPU",
+        "スマホ対応"
+      ],
       "icon": "🃏"
     },
     {
@@ -81,8 +89,32 @@
       "launchMode": "player",
       "url": "./games/game-2/index.html",
       "thumbnail": "./assets/game-2-thumb.png",
-      "tags": ["パズル", "全30ステージ", "スマホ対応"],
+      "tags": [
+        "パズル",
+        "全30ステージ",
+        "スマホ対応"
+      ],
       "icon": "🐱"
+    },
+    {
+      "id": "lucifer-fish",
+      "title": "ルシファーのおさかなキャッチ",
+      "subtitle": "60秒キャッチゲーム",
+      "description": "黒猫ルシファーを左右に動かして落ちてくる魚をキャッチ。お風呂に当たったら終了の60秒ミニゲーム。",
+      "category": "アクション",
+      "badge": "NEW",
+      "accent": "sky",
+      "status": "playable",
+      "featured": false,
+      "launchMode": "player",
+      "url": "./games/lucifer-fish/index.html",
+      "thumbnail": "./assets/lucifer-fish-thumb.png",
+      "tags": [
+        "黒猫",
+        "60秒",
+        "スマホ対応"
+      ],
+      "icon": "🐈‍⬛"
     }
   ]
 }
