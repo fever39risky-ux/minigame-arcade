@@ -1,0 +1,36 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>ルシファーのおさかなキャッチ</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;font-family:system-ui,sans-serif;background:#17141f;color:#fff;display:flex;flex-direction:column;align-items:center;min-height:100dvh}
+header{width:min(480px,100%);display:flex;justify-content:space-between;padding:12px 16px;font-weight:700}
+canvas{width:min(480px,100vw);height:min(640px,calc(100dvh - 120px));background:linear-gradient(#2b2440,#17141f);border-radius:16px;touch-action:none}
+button{margin:12px;padding:12px 28px;border:0;border-radius:999px;background:#f5c542;font-weight:800;font-size:16px}
+p{margin:0 16px 12px;color:#cfc9dd;font-size:14px;text-align:center}
+</style></head><body>
+<header><span>🐈‍⬛ ルシファーのおさかなキャッチ</span><span id="score">0</span></header>
+<canvas id="c" width="480" height="640"></canvas>
+<button id="start">スタート</button>
+<p>左右に動かして魚をキャッチ。お風呂（🛁）に当たると終了。60秒で何匹いける？</p>
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d'),sc=document.getElementById('score');
+let cat=240,items=[],score=0,time=60,playing=false,last=0,spawn=0;
+function draw(){
+ x.clearRect(0,0,480,640);
+ x.font='28px serif';x.fillText('⏱ '+Math.ceil(time),16,36);
+ for(const i of items){x.font='40px serif';x.fillText(i.t,i.x-20,i.y)}
+ x.font='64px serif';x.fillText('🐈‍⬛',cat-32,610);
+ if(!playing){x.fillStyle='rgba(0,0,0,.45)';x.fillRect(0,0,480,640);x.fillStyle='#fff';x.font='bold 34px sans-serif';x.textAlign='center';
+  x.fillText(score?score+'匹キャッチ！':'おさかなキャッチ',240,300);x.font='18px sans-serif';x.fillText('スタートを押してね',240,340);x.textAlign='left'}
+}
+function loop(ts){if(!playing)return;const dt=Math.min(.05,(ts-last)/1000||0);last=ts;time-=dt;spawn-=dt;
+ if(spawn<=0){spawn=.55;const bath=Math.random()<.22;items.push({x:30+Math.random()*420,y:-30,v:180+Math.random()*160+(60-time)*3,t:bath?'🛁':'🐟',bath})}
+ for(const i of items)i.y+=i.v*dt;
+ items=items.filter(i=>{if(i.y>560&&i.y<625&&Math.abs(i.x-cat)<48){if(i.bath){end()}else{score++;sc.textContent=score}return false}return i.y<660});
+ if(time<=0)end();draw();if(playing)requestAnimationFrame(loop)}
+function end(){playing=false;draw();document.getElementById('start').textContent='もう一回'}
+document.getElementById('start').onclick=()=>{score=0;time=60;items=[];sc.textContent=0;playing=true;last=performance.now();requestAnimationFrame(loop)};
+function move(e){const r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e;cat=Math.max(32,Math.min(448,(p.clientX-r.left)/r.width*480))}
+cv.addEventListener('pointermove',move);cv.addEventListener('touchmove',e=>{e.preventDefault();move(e)},{passive:false});
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')cat=Math.max(32,cat-28);if(e.key==='ArrowRight')cat=Math.min(448,cat+28);draw()});
+draw();
+</script></body></html>
