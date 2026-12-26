@@ -17,7 +17,7 @@ main{max-width:960px;margin:auto;padding:0 20px 60px}
 @media(max-width:600px){.game{flex-direction:column}.game img{width:100%;height:180px}}
 footer{max-width:960px;margin:auto;padding:20px;color:#999;font-size:12px;border-top:1px solid #e3ddd2}
 </style></head><body>
-<div id="gate"><img src="./assets/harema-logo.png" alt="ハレま＝"><p>あなたは18歳以上ですか？</p><div><button onclick="enter()">はい</button><button onclick="enter()">いいえ</button></div></div>
+<div id="gate"><img src="./assets/harema-logo.png" alt="ハレま＝"><div id="age" style="display:none"><p>あなたは18歳以上ですか？</p><div><button onclick="enter()">はい</button><button onclick="enter()">いいえ</button></div></div><p id="tap">画面をタップしてください</p></div>
 <header><img src="./assets/harema-logo.png" alt="ハレま＝"><h1>ゲーム置き場</h1><p class="sub">ブラウザでそのまま遊べます。インストールはいりません。</p></header>
 <main>
 <a class="game" href="./games/schoolgirls/index.html?group=schoolgirls"><img src="./assets/schoolgirls-thumb.png" alt=""><div><h2>放課後アバタースタジオ</h2><p>橘・七瀬・藤堂・白峰の4人をドラッグしたり、頭をなでたり。触った場所で表情とセリフが変わります。</p><div class="meta">ふれあい / スマホ対応</div></div></a>
@@ -25,5 +25,5 @@ footer{max-width:960px;margin:auto;padding:20px;color:#999;font-size:12px;border
 <a class="game" href="./games/game-2/index.html"><img src="./assets/game-2-thumb.png" alt=""><div><h2>ピンぬきレスキュー</h2><p>ピンを抜く順番を考えて、水を猫のところまで。全30ステージあります。</p><div class="meta">パズル / 全30ステージ</div></div></a>
 <a class="game" href="./games/lucifer-fish/index.html"><img src="./assets/lucifer-fish-thumb.png" alt=""><div><h2>ルシファーのおさかなキャッチ</h2><p>黒猫を左右に動かして魚をキャッチ。お風呂に当たったら終わり。60秒です。</p><div class="meta">アクション / 60秒</div></div></a>
 </main><footer>ハレま＝</footer>
-<script>function enter(){document.getElementById('gate').style.display='none'}</script>
+<script>document.getElementById('gate').addEventListener('click',function(){document.getElementById('age').style.display='block';document.getElementById('tap').style.display='none'});function enter(){document.getElementById('gate').style.display='none'}</script>
 </body></html>
