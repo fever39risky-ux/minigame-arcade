@@ -1,105 +1,29 @@
-<!doctype html>
-<html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#FFFBF5" />
-    <title>放課後ミニゲームカフェ | ブラウザで遊べるミニゲーム集</title>
-    <meta
-      name="description"
-      content="ブラウザですぐ遊べる明るくポップなミニゲーム集。Live2D風「放課後アバタースタジオ（橘・七瀬・藤堂・白峰）」や各種ミニゲームを楽しめます。"
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="放課後ミニゲームカフェ | ブラウザで遊べるミニゲーム集" />
-    <meta
-      property="og:description"
-      content="橘・七瀬・藤堂・白峰のLive2D風アバタースタジオなど、PC＆スマホですぐ遊べるミニゲームポータル。"
-    />
-    <meta property="og:url" content="https://fever39risky-ux.github.io/minigame-arcade/" />
-    <meta property="og:image" content="https://fever39risky-ux.github.io/minigame-arcade/assets/ogp.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="放課後ミニゲームカフェ" />
-    <meta
-      name="twitter:description"
-      content="橘・七瀬・藤堂・白峰のLive2D風アバタースタジオなど、ブラウザですぐ遊べるミニゲーム集！"
-    />
-    <meta name="twitter:image" content="https://fever39risky-ux.github.io/minigame-arcade/assets/ogp.png" />
-    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./assets/styles.css" />
-  </head>
-  <body class="portal-body">
-    <div class="ambient-bg" aria-hidden="true">
-      <div class="ambient-orb orb-1"></div>
-      <div class="ambient-orb orb-2"></div>
-      <div class="ambient-orb orb-3"></div>
-    </div>
-
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="./" class="brand" aria-label="放課後ミニゲームカフェ トップページ">
-          <span class="brand-badge" aria-hidden="true">☕</span>
-          <span class="brand-text">
-            <span class="brand-en" id="site-en-title">AFTER SCHOOL ARCADE</span>
-            <span class="brand-jp" id="site-title">放課後ミニゲームカフェ</span>
-          </span>
-        </a>
-
-        <div class="header-status">
-          <span class="open-pill" id="open-count-pill">
-            <span class="open-dot" aria-hidden="true"></span>
-            <span>OPEN</span>
-          </span>
-        </div>
-      </div>
-    </header>
-
-    <main class="container main-content">
-      <!-- Sunlit Cafe Welcome Banner -->
-      <section class="welcome-strip" aria-label="ようこそ">
-        <div class="welcome-copy">
-          <span class="welcome-kicker">✨ FREE BROWSER MINI-GAMES</span>
-          <h1 class="welcome-heading">
-            放課後にふらっと遊べる、<br class="sp-only" />
-            <span class="accent-underline">ミニゲーム集</span>へようこそ！
-          </h1>
-          <p class="welcome-sub" id="site-tagline">
-            ブラウザですぐ遊べる、ゆるっと楽しいミニゲーム集。PCでもスマホでもワンタップでスタートできます。
-          </p>
-        </div>
-      </section>
-
-      <!-- Featured Hero Card (rendered from games.json) -->
-      <section id="featured-section" class="featured-section" aria-label="ピックアップゲーム"></section>
-
-      <!-- Menu / All Games Section -->
-      <section class="menu-section" aria-labelledby="menu-heading">
-        <div class="section-head">
-          <div>
-            <span class="section-eyebrow">TODAY'S MENU</span>
-            <h2 id="menu-heading" class="section-title">ゲームメニュー</h2>
-          </div>
-          <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="カテゴリ絞り込み"></div>
-        </div>
-
-        <div id="games-grid" class="games-grid" aria-live="polite"></div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p class="footer-brand">☕ <span id="footer-title">放課後ミニゲームカフェ</span></p>
-        <p class="footer-note" id="footer-note">PC・スマホのブラウザからインストール不要で遊べます</p>
-      </div>
-    </footer>
-
-    <script src="./assets/app.js" defer></script>
-  </body>
-</html>
+<!doctype html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ハレま＝ ゲーム置き場</title><style>
+body{margin:0;background:#faf7f2;color:#222;font-family:"Hiragino Kaku Gothic ProN",sans-serif}
+#gate{position:fixed;inset:0;background:#111;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:10;text-align:center;padding:20px}
+#gate img{max-width:min(420px,80vw);margin-bottom:36px}
+#gate button{font-size:18px;padding:12px 44px;margin:6px;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer}
+#gate button:hover{background:#fff;color:#111}
+header{padding:28px 20px 8px;max-width:960px;margin:auto}
+header img{height:54px}
+h1{font-size:22px;margin:18px 0 4px}
+.sub{color:#666;font-size:14px;margin:0 0 24px}
+main{max-width:960px;margin:auto;padding:0 20px 60px}
+.game{display:flex;gap:18px;padding:18px 0;border-top:1px solid #e3ddd2;text-decoration:none;color:inherit}
+.game img{width:180px;height:110px;object-fit:cover;border-radius:6px;background:#eee}
+.game h2{font-size:18px;margin:2px 0 6px}
+.game p{margin:0;color:#555;font-size:14px;line-height:1.6}
+.meta{font-size:12px;color:#999;margin-top:8px}
+@media(max-width:600px){.game{flex-direction:column}.game img{width:100%;height:180px}}
+footer{max-width:960px;margin:auto;padding:20px;color:#999;font-size:12px;border-top:1px solid #e3ddd2}
+</style></head><body>
+<div id="gate"><img src="./assets/harema-logo.png" alt="ハレま＝"><p>あなたは18歳以上ですか？</p><div><button onclick="enter()">はい</button><button onclick="enter()">いいえ</button></div></div>
+<header><img src="./assets/harema-logo.png" alt="ハレま＝"><h1>ゲーム置き場</h1><p class="sub">ブラウザでそのまま遊べます。インストールはいりません。</p></header>
+<main>
+<a class="game" href="./games/schoolgirls/index.html?group=schoolgirls"><img src="./assets/schoolgirls-thumb.png" alt=""><div><h2>放課後アバタースタジオ</h2><p>橘・七瀬・藤堂・白峰の4人をドラッグしたり、頭をなでたり。触った場所で表情とセリフが変わります。</p><div class="meta">ふれあい / スマホ対応</div></div></a>
+<a class="game" href="./games/game-1/index.html"><img src="./assets/game-1-thumb.png" alt=""><div><h2>1か7か</h2><p>手札を作ってCPUと6ラウンド。1を出すか、7を出すか。読み合いだけのカードゲームです。</p><div class="meta">カードゲーム / 対CPU</div></div></a>
+<a class="game" href="./games/game-2/index.html"><img src="./assets/game-2-thumb.png" alt=""><div><h2>ピンぬきレスキュー</h2><p>ピンを抜く順番を考えて、水を猫のところまで。全30ステージあります。</p><div class="meta">パズル / 全30ステージ</div></div></a>
+<a class="game" href="./games/lucifer-fish/index.html"><img src="./assets/lucifer-fish-thumb.png" alt=""><div><h2>ルシファーのおさかなキャッチ</h2><p>黒猫を左右に動かして魚をキャッチ。お風呂に当たったら終わり。60秒です。</p><div class="meta">アクション / 60秒</div></div></a>
+</main><footer>ハレま＝</footer>
+<script>function enter(){document.getElementById('gate').style.display='none'}</script>
+</body></html>
